@@ -1,0 +1,38 @@
+body {
+	font-family: 'Roboto', sans-serif;
+	font-weight: 300;
+	color: rgb(30, 50, 80);
+	margin: 0;
+	padding: 10px;
+	max-width: 700px;
+	margin: auto;
+}
+
+a,
+a:visited {
+	text-decoration: none;
+	color: rgb(0, 131, 207);
+}
+
+.h-center {
+	display: flex;
+	flex-direction: baseline;
+}
+
+.v-center {
+	display: flex;
+	flex-direction: column;
+}
+
+.a-left {
+	align-items: left;
+}
+
+.a-right {
+	align-items: right;
+}
+
+label {
+	display: inline-block;
+	min-width: 30px;
+}
