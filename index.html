@@ -28,6 +28,26 @@
 		<img src="./assets/diagram-stack.drawio.png" >
 	</div>
 
+		<!-- demo -->
+	<div class='demo-container'>		
+		<h2>Demo: Elexon REMIT Market Messages</h2>
+		<p>
+			This project is a data ingestion pipeline for processing of 
+			the Elenox's REMIT Urgent Market Messages (UMMs).		
+		</p>
+		<h3>Grafana</h3>
+		<p>Live dashboard of 24H REMIT messages by fuel types,
+			using an Iceberg table in Silver layer, 
+			deduplicated via a Flink stream job.
+		</p>
+		<img src="./assets/demo/elenox/grafana.png">
+
+		<h3>Flink</h3>
+		<img src="./assets/demo/elenox/flink-job-dedup.png">
+
+		<h3>Redpanda</h3>
+		<img src="./assets/demo/elenox/redpanda-kafka-topic.png">
+	</div>
 </body>
 
 </html>
