@@ -36,3 +36,8 @@ label {
 	display: inline-block;
 	min-width: 30px;
 }
+
+.demo-container img {
+	display: block;
+	width: 100%;
+}
