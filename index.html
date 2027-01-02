@@ -8,7 +8,7 @@
 </head>
 
 <body>
-	<h1 style="line-height: 1;">Composable Data & AI</h1>
+	<h1 style="line-height: 1;">Composable Data & AI</h1>	
 	<div style="font-size:.9em; margin-bottom: 50px;">
 		<p>
 			<a style="display: inline-flex; align-items: center; color:rgb(30,50,80)" href="https://github.com/ghasimi">
@@ -24,29 +24,36 @@
 
 		<div>
 			<p>Composable systems use modular parts that can be mixed and swapped for optimal solutions.</p>
-		</div>
-		<img src="./assets/diagram-stack.drawio.png" >
+		</div>		
 	</div>
 
-		<!-- demo -->
-	<div class='demo-container'>		
-		<h2>Demo: Elexon REMIT Market Messages</h2>
+	<!-- Architecture -->
+	<div>
+		<h2>The Architecture</h2>
+		<img class='img-fit' src="./assets/diagram-stack.drawio.png" >
+	</div>
+
+		<!-- Case Studies -->
+	<div>				
+		<h2>Case Study: Elexon REMIT Events</h2>
 		<p>
-			This project is a data ingestion pipeline for processing of 
+			An ETL pipeline for processing of 
 			the Elenox's REMIT Urgent Market Messages (UMMs).		
 		</p>
 		<h3>Grafana</h3>
-		<p>Live dashboard of 24H REMIT messages by fuel types,
-			using an Iceberg table in Silver layer, 
-			deduplicated via a Flink stream job.
+		<p>Live dashboard of REMIT events by fuel types,
+			using a Gold view built on a Silver table that is
+			deduplicated by a Flink stream job.
 		</p>
-		<img src="./assets/demo/elenox/grafana.png">
+		<img class='img-fit' src="./assets/demo/elenox/grafana.png">
 
 		<h3>Flink</h3>
-		<img src="./assets/demo/elenox/flink-job-dedup.png">
+		<p>Stream dedup job.</p>
+		<img class='img-fit' src="./assets/demo/elenox/flink-job-dedup.png">
 
 		<h3>Redpanda</h3>
-		<img src="./assets/demo/elenox/redpanda-kafka-topic.png">
+		<p>Kafka topics and corresponding events as they arrive.</p>
+		<img class='img-fit' src="./assets/demo/elenox/redpanda-kafka-topic.png">
 	</div>
 </body>
 

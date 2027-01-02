@@ -37,7 +37,8 @@ label {
 	min-width: 30px;
 }
 
-.demo-container img {
+.img-fit {
 	display: block;
 	width: 100%;
+	max-width: 700px;
 }
